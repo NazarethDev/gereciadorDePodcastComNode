@@ -1,0 +1,24 @@
+
+
+{
+  "name": "projeto-app-gerenciador-podcast",
+  "version": "1.0.0",
+  "main": "index.js",
+  "__comentário": "o trecho que diz '--env-file=.env' tem como propósito indicar que o arquivo .env precisa ser incluído na execusão para que as variáveis de ambiente definidas funcionem",
+  "scripts": {
+    "start:dev": "tsx --env-file=.env src/server.ts",
+    "start:watch": "tsx watch --env-file=.env src/server.ts",
+    "dist": "tsup src",
+    "start:dist": "npm run dist && --env-file=.env node/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/node": "^24.2.0",
+    "tsup": "^8.5.0",
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.2"
+  }
+}
